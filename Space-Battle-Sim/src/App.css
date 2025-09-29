@@ -1,0 +1,16 @@
+.title {
+    font-size: 3em;
+    color: #fffefe;
+    text-align: center;
+    text-shadow: #aeadad 5px 0 10px;
+}
+
+.game-status { 
+    font-size: 2em;
+    color: #fffefe;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Franklin Gothic Medium'; 
+    border-bottom: #fffefe 1px solid;
+
+}
